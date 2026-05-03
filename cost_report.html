@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azure Cost Optimizer Report — Thursday, 30 April 2026</title>
+</head>
+<body style="margin:0;padding:0;background:#f3f4f6;font-family:-apple-system,sans-serif;">
+<div style="max-width:760px;margin:0 auto;padding:24px 16px;">
+
+  <div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;padding:10px 16px;margin-bottom:20px;font-size:13px;color:#92400e;text-align:center;"><strong>⚠️ Demo Mode</strong> — This report uses mock data. Connect a real Azure subscription to see live results.</div>
+
+  <!-- Header -->
+  <div style="background:linear-gradient(135deg,#1e3a5f,#2563eb);
+              border-radius:16px;padding:28px 32px;margin-bottom:20px;color:#fff;">
+    <h1 style="margin:0 0 6px;font-size:22px;">☁️ Azure Cost Optimizer</h1>
+    <p style="margin:0;opacity:.85;font-size:13px;">Thursday, 30 April 2026 · Subscription analysis report</p>
+  </div>
+
+  <!-- Executive Summary -->
+  <div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+              padding:16px 20px;margin-bottom:20px;">
+    <h3 style="margin:0 0 8px;font-size:14px;color:#6b7280;font-weight:500;text-transform:uppercase;letter-spacing:0.05em;">Executive Summary</h3>
+    <p style="margin:0;font-size:14px;color:#374151;line-height:1.6;">Found 10 wasteful resources with estimated savings of $206.40/month.</p>
+  </div>
+
+  <!-- Stats row -->
+  <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:20px;">
+    <tr>
+      <td style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;text-align:center;width:25%;">
+        <div style="font-size:22px;font-weight:800;color:#1e3a5f;">AUD $4,382</div>
+        <div style="font-size:11px;color:#6b7280;margin-top:2px;">30-day spend</div>
+        <div style="font-size:11px;color:#dc2626;margin-top:2px;font-weight:600;">+10.1% MoM</div>
+      </td>
+      <td width="10"></td>
+      <td style="background:#fee2e2;border:1px solid #fca5a5;border-radius:12px;padding:16px;text-align:center;width:25%;">
+        <div style="font-size:22px;font-weight:800;color:#991b1b;">2</div>
+        <div style="font-size:11px;color:#991b1b;margin-top:2px;">🔴 High severity</div>
+      </td>
+      <td width="10"></td>
+      <td style="background:#fef3c7;border:1px solid #fcd34d;border-radius:12px;padding:16px;text-align:center;width:25%;">
+        <div style="font-size:22px;font-weight:800;color:#92400e;">4</div>
+        <div style="font-size:11px;color:#92400e;margin-top:2px;">🟡 Medium severity</div>
+      </td>
+      <td width="10"></td>
+      <td style="background:#d1fae5;border:1px solid #6ee7b7;border-radius:12px;padding:16px;text-align:center;width:25%;">
+        <div style="font-size:22px;font-weight:800;color:#065f46;">$206</div>
+        <div style="font-size:11px;color:#065f46;margin-top:2px;">💰 Monthly savings</div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Spend by Resource Group -->
+  <div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+              padding:16px 20px;margin-bottom:20px;">
+    <h3 style="margin:0 0 16px;font-size:14px;color:#111827;">📊 Spend by Resource Group — Last 30 Days</h3>
+    
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-production</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $2,140.20</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#2563eb;width:100%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-development</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $890.40</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#d97706;width:41%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-staging</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $612.30</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#059669;width:28%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-networking</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $380.10</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#059669;width:17%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-shared-services</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $220.80</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#059669;width:10%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+<div style="margin-bottom:10px;">
+  <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+    <span style="font-size:12px;color:#374151;font-weight:500;">rg-security</span>
+    <span style="font-size:12px;color:#374151;font-weight:600;">AUD $138.70</span>
+  </div>
+  <div style="background:#f3f4f6;border-radius:4px;height:8px;">
+    <div style="background:#059669;width:6%;height:8px;border-radius:4px;"></div>
+  </div>
+</div>
+  </div>
+
+  <!-- AI Recommendations -->
+  <div style="margin-bottom:20px;">
+    <h3 style="margin:0 0 12px;font-size:16px;color:#111827;">🤖 Top Recommendations</h3>
+    
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;padding:14px;font-family:-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+    <span style="background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;
+                 padding:2px 8px;border-radius:4px;">#1</span>
+    <div style="text-align:right;">
+      <span style="color:#059669;font-size:13px;font-weight:700;">💰 $89.00/mo</span>
+      <span style="margin-left:8px;color:#059669;font-size:11px;font-weight:600;">
+        Low effort
+      </span>
+    </div>
+  </div>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#111827;">Underutilised VM — vm-dev-buildagent-02</p>
+  <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.5;">Switch to Azure DevOps hosted agents or resize to Standard_D2s_v3</p>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;padding:14px;font-family:-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+    <span style="background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;
+                 padding:2px 8px;border-radius:4px;">#1</span>
+    <div style="text-align:right;">
+      <span style="color:#059669;font-size:13px;font-weight:700;">💰 $45.00/mo</span>
+      <span style="margin-left:8px;color:#059669;font-size:11px;font-weight:600;">
+        Low effort
+      </span>
+    </div>
+  </div>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#111827;">Underutilised VM — vm-prod-reporting-01</p>
+  <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.5;">Resize to Standard_B2s or Standard_D2s_v3 — same workload, half the cost</p>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;padding:14px;font-family:-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+    <span style="background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;
+                 padding:2px 8px;border-radius:4px;">#1</span>
+    <div style="text-align:right;">
+      <span style="color:#059669;font-size:13px;font-weight:700;">💰 $25.60/mo</span>
+      <span style="margin-left:8px;color:#059669;font-size:11px;font-weight:600;">
+        Low effort
+      </span>
+    </div>
+  </div>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#111827;">Unattached Disk — data-disk-prod-001</p>
+  <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.5;">Delete or snapshot and delete if no longer needed</p>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;padding:14px;font-family:-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+    <span style="background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;
+                 padding:2px 8px;border-radius:4px;">#1</span>
+    <div style="text-align:right;">
+      <span style="color:#059669;font-size:13px;font-weight:700;">💰 $12.80/mo</span>
+      <span style="margin-left:8px;color:#059669;font-size:11px;font-weight:600;">
+        Low effort
+      </span>
+    </div>
+  </div>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#111827;">Old Snapshot — snap-vm-prod-before-migration</p>
+  <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.5;">Safe to delete — migration was successful 3 months ago</p>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;padding:14px;font-family:-apple-system,sans-serif;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+    <span style="background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;
+                 padding:2px 8px;border-radius:4px;">#1</span>
+    <div style="text-align:right;">
+      <span style="color:#059669;font-size:13px;font-weight:700;">💰 $12.40/mo</span>
+      <span style="margin-left:8px;color:#059669;font-size:11px;font-weight:600;">
+        Low effort
+      </span>
+    </div>
+  </div>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#111827;">Stopped VM — vm-staging-web-02</p>
+  <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.5;">Delete if UAT is complete, or restart if still needed</p>
+</div>
+  </div>
+
+  <!-- Quick Wins -->
+  <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;
+              padding:16px 20px;margin-bottom:20px;">
+    <h3 style="margin:0 0 10px;font-size:14px;color:#065f46;">⚡ Quick Wins — Do These First</h3>
+    <ul style="margin:0;padding-left:16px;">
+      <li style="margin:6px 0;font-size:13px;color:#374151;">✅ Delete or snapshot and delete if no longer needed</li><li style="margin:6px 0;font-size:13px;color:#374151;">✅ Delete or snapshot and delete if no longer needed</li><li style="margin:6px 0;font-size:13px;color:#374151;">✅ Delete if no longer needed, or document why it must be retained</li>
+    </ul>
+  </div>
+
+  <!-- All Findings -->
+  <div style="margin-bottom:20px;">
+    <h3 style="margin:0 0 12px;font-size:16px;color:#111827;">
+      🔍 All Findings (10 issues · 2 high · 4 medium · 4 low)
+    </h3>
+    
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fee2e2;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#991b1b;font-size:12px;">🔴 HIGH — Unattached Disk</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $25.60/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">data-disk-prod-001</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-production · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">512 GB Premium SSD disk sitting idle — was attached to a deleted VM</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete or snapshot and delete if no longer needed</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fee2e2;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#991b1b;font-size:12px;">🔴 HIGH — Unattached Disk</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $6.40/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">backup-disk-dev-003</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-development · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">128 GB Standard SSD disk sitting idle for 47 days</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete or snapshot and delete if no longer needed</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fef3c7;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#92400e;font-size:12px;">🟡 MEDIUM — Stopped VM</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $8.20/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">vm-dev-jumpbox-01</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-development · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">VM is deallocated — still paying for OS disk (128 GB Premium SSD) and data disk</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete if no longer needed, or document why it must be retained</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fef3c7;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#92400e;font-size:12px;">🟡 MEDIUM — Stopped VM</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $12.40/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">vm-staging-web-02</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-staging · 📍 australiasoutheast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">VM stopped for 23 days — was used for UAT testing</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete if UAT is complete, or restart if still needed</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#dbeafe;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#1e3a5f;font-size:12px;">🔵 LOW — Orphaned Public IP</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $3.50/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">pip-old-loadbalancer</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-networking · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Static public IP not attached to any resource — load balancer was deleted</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete if not planned for future use — costs ~$3.50/month</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#dbeafe;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#1e3a5f;font-size:12px;">🔵 LOW — Orphaned Public IP</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $3.50/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">pip-test-vm-removed</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-development · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Reserved static IP left over from deleted test VM</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete immediately — no planned use</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#dbeafe;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#1e3a5f;font-size:12px;">🔵 LOW — Empty Resource Group</span>
+    
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">rg-poc-2024-q1</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-poc-2024-q1 · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Resource group contains no resources — POC was completed</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Delete to keep subscription clean</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#dbeafe;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#1e3a5f;font-size:12px;">🔵 LOW — Old Snapshot</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $12.80/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">snap-vm-prod-before-migration</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-production · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Snapshot is 94 days old (256 GB) — taken before a migration that completed successfully</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Safe to delete — migration was successful 3 months ago</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fef3c7;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#92400e;font-size:12px;">🟡 MEDIUM — Underutilised VM</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $45.00/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">vm-prod-reporting-01</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-production · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Standard_D4s_v3 (4 vCPUs) averaging 2.3% CPU over 7 days — massively oversized</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Resize to Standard_B2s or Standard_D2s_v3 — same workload, half the cost</p>
+  </div>
+</div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+            margin-bottom:12px;overflow:hidden;font-family:-apple-system,sans-serif;">
+  <div style="background:#fef3c7;padding:8px 14px;display:flex;
+              justify-content:space-between;align-items:center;">
+    <span style="font-weight:700;color:#92400e;font-size:12px;">🟡 MEDIUM — Underutilised VM</span>
+    <span style="color:#059669;font-size:12px;font-weight:600;">💰 Save $89.00/mo</span>
+  </div>
+  <div style="padding:12px 14px;">
+    <p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#111827;">vm-dev-buildagent-02</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#6b7280;">📁 rg-development · 📍 australiaeast</p>
+    <p style="margin:6px 0 4px;font-size:13px;color:#374151;">Standard_D8s_v3 (8 vCPUs) averaging 1.1% CPU — was over-provisioned for build spikes</p>
+    <p style="margin:4px 0 0;font-size:12px;color:#2563eb;">→ Switch to Azure DevOps hosted agents or resize to Standard_D2s_v3</p>
+  </div>
+</div>
+  </div>
+
+  <!-- Savings Summary -->
+  <div style="background:linear-gradient(135deg,#065f46,#059669);
+              border-radius:12px;padding:20px 24px;margin-bottom:20px;color:#fff;text-align:center;">
+    <p style="margin:0 0 4px;font-size:13px;opacity:.85;">Estimated savings if all issues resolved</p>
+    <p style="margin:0;font-size:32px;font-weight:800;">AUD $206.40 / month</p>
+    <p style="margin:4px 0 0;font-size:14px;opacity:.85;">AUD $2,476.80 / year</p>
+  </div>
+
+  <!-- Footer -->
+  <div style="text-align:center;padding:16px;color:#9ca3af;font-size:11px;">
+    Generated by Azure Cost Optimizer ·
+    <a href="https://jjawa11.github.io" style="color:#2563eb;">jjawa11.github.io</a>
+  </div>
+
+</div>
+</body></html>
